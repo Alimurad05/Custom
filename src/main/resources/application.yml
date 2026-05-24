@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/certificate_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+server:
+  port: 8084
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+app:
+  base-url: http://localhost:8084
+  jwt:
+    secret: Y2VydGlmaWNhdGVPcmlnaW5TeXN0ZW1TZWNyZXRLZXkyMDI2Rm9ySlNPTldlYlRva2Vu
+    expiration: 86400000
